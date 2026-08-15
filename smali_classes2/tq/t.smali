@@ -1,0 +1,17 @@
+.class public final Ltq/t;
+.super Ltq/w;
+.source "SourceFile"
+
+
+# static fields
+.field public static a:Ltq/t;
+
+
+# virtual methods
+.method public final f()Ljava/lang/String;
+    .locals 1
+
+    const-string v0, "com.google.firebase.perf.TraceEventCountBackground"
+
+    return-object v0
+.end method

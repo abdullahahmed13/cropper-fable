@@ -1,0 +1,482 @@
+.class public abstract Lco/fable/feeds/home/q1;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# direct methods
+.method public static final LikedNotification(Lco/fable/data/UserActivity;Llb/i;Lqw/l;Ln1/l;I)V
+    .locals 6
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lco/fable/data/UserActivity;",
+            "Llb/i;",
+            "Lqw/l;",
+            "Ln1/l;",
+            "I)V"
+        }
+    .end annotation
+
+    const-string v0, "item"
+
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/m;->h(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "headerState"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/m;->h(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "onEvent"
+
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/m;->h(Ljava/lang/Object;Ljava/lang/String;)V
+
+    check-cast p3, Ln1/k0;
+
+    const v0, 0x164c3feb
+
+    invoke-virtual {p3, v0}, Ln1/k0;->d0(I)Ln1/l;
+
+    and-int/lit8 v0, p4, 0x6
+
+    if-nez v0, :cond_1
+
+    invoke-virtual {p3, p0}, Ln1/k0;->i(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const/4 v0, 0x4
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x2
+
+    :goto_0
+    or-int/2addr v0, p4
+
+    goto :goto_1
+
+    :cond_1
+    move v0, p4
+
+    :goto_1
+    and-int/lit8 v1, p4, 0x30
+
+    if-nez v1, :cond_3
+
+    invoke-virtual {p3, p1}, Ln1/k0;->i(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2
+
+    const/16 v1, 0x20
+
+    goto :goto_2
+
+    :cond_2
+    const/16 v1, 0x10
+
+    :goto_2
+    or-int/2addr v0, v1
+
+    :cond_3
+    and-int/lit16 v1, p4, 0x180
+
+    if-nez v1, :cond_5
+
+    invoke-virtual {p3, p2}, Ln1/k0;->i(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_4
+
+    const/16 v1, 0x100
+
+    goto :goto_3
+
+    :cond_4
+    const/16 v1, 0x80
+
+    :goto_3
+    or-int/2addr v0, v1
+
+    :cond_5
+    and-int/lit16 v1, v0, 0x93
+
+    const/16 v2, 0x92
+
+    const/4 v3, 0x1
+
+    if-eq v1, v2, :cond_6
+
+    move v1, v3
+
+    goto :goto_4
+
+    :cond_6
+    const/4 v1, 0x0
+
+    :goto_4
+    and-int/lit8 v2, v0, 0x1
+
+    invoke-virtual {p3, v2, v1}, Ln1/k0;->R(IZ)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_7
+
+    new-instance v1, Lco/fable/feeds/home/c;
+
+    const/4 v2, 0x1
+
+    invoke-direct {v1, p0, p2, v2}, Lco/fable/feeds/home/c;-><init>(Lco/fable/data/UserActivity;Lqw/l;I)V
+
+    const/16 v2, 0x36
+
+    const v4, 0x600249e4
+
+    invoke-static {v4, v3, v1, p3, v2}, Lx1/f;->rememberComposableLambda(IZLjava/lang/Object;Ln1/l;I)Lx1/c;
+
+    move-result-object v1
+
+    shr-int/lit8 v0, v0, 0x3
+
+    and-int/lit8 v2, v0, 0xe
+
+    or-int/lit16 v2, v2, 0x180
+
+    and-int/lit8 v0, v0, 0x70
+
+    or-int/2addr v0, v2
+
+    invoke-static {p1, p2, v1, p3, v0}, Llb/j;->ActivityItem(Llb/i;Lqw/l;Lqw/p;Ln1/l;I)V
+
+    goto :goto_5
+
+    :cond_7
+    invoke-virtual {p3}, Ln1/k0;->U()V
+
+    :goto_5
+    invoke-virtual {p3}, Ln1/k0;->t()Ln1/y1;
+
+    move-result-object p3
+
+    if-eqz p3, :cond_8
+
+    new-instance v0, Lco/fable/feeds/home/d;
+
+    const/4 v5, 0x1
+
+    move-object v1, p0
+
+    move-object v2, p1
+
+    move-object v3, p2
+
+    move v4, p4
+
+    invoke-direct/range {v0 .. v5}, Lco/fable/feeds/home/d;-><init>(Lco/fable/data/UserActivity;Llb/i;Lqw/l;II)V
+
+    iput-object v0, p3, Ln1/y1;->d:Lqw/o;
+
+    :cond_8
+    return-void
+.end method
+
+.method private static final LikedNotification$lambda$0(Lco/fable/data/UserActivity;Lqw/l;Lg0/o2;Ln1/l;I)Lkotlin/Unit;
+    .locals 23
+
+    move-object/from16 v0, p1
+
+    const-string v1, "$this$ActivityItem"
+
+    move-object/from16 v2, p2
+
+    invoke-static {v2, v1}, Lkotlin/jvm/internal/m;->h(Ljava/lang/Object;Ljava/lang/String;)V
+
+    and-int/lit8 v1, p4, 0x11
+
+    const/16 v2, 0x10
+
+    const/4 v3, 0x1
+
+    const/4 v4, 0x0
+
+    if-eq v1, v2, :cond_0
+
+    move v1, v3
+
+    goto :goto_0
+
+    :cond_0
+    move v1, v4
+
+    :goto_0
+    and-int/lit8 v2, p4, 0x1
+
+    move-object/from16 v3, p3
+
+    check-cast v3, Ln1/k0;
+
+    invoke-virtual {v3, v2, v1}, Ln1/k0;->R(IZ)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_d
+
+    invoke-virtual/range {p0 .. p0}, Lco/fable/data/UserActivity;->N()Lco/fable/data/ActivityObject;
+
+    move-result-object v1
+
+    instance-of v2, v1, Lco/fable/data/ActivityObject$ActivityBookReview;
+
+    sget-object v5, Ln1/k;->a:Ln1/c;
+
+    if-eqz v2, :cond_3
+
+    const v2, -0x55a9bd40
+
+    invoke-virtual {v3, v2}, Ln1/k0;->b0(I)V
+
+    move-object v6, v1
+
+    check-cast v6, Lco/fable/data/ActivityObject$ActivityBookReview;
+
+    invoke-virtual {v3, v0}, Ln1/k0;->g(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    invoke-virtual {v3}, Ln1/k0;->O()Ljava/lang/Object;
+
+    move-result-object v2
+
+    if-nez v1, :cond_1
+
+    if-ne v2, v5, :cond_2
+
+    :cond_1
+    new-instance v2, Lco/fable/feeds/home/e;
+
+    const/16 v1, 0x10
+
+    invoke-direct {v2, v1, v0}, Lco/fable/feeds/home/e;-><init>(ILqw/l;)V
+
+    invoke-virtual {v3, v2}, Ln1/k0;->m0(Ljava/lang/Object;)V
+
+    :cond_2
+    move-object v10, v2
+
+    check-cast v10, Lqw/a;
+
+    const/4 v12, 0x0
+
+    const/4 v13, 0x6
+
+    const/4 v7, 0x0
+
+    const-wide/16 v8, 0x0
+
+    move-object/from16 v11, p3
+
+    invoke-static/range {v6 .. v13}, Lpb/g;->ReviewBox-cf5BqRc(Lco/fable/data/ActivityObject$ActivityBookReview;ZJLqw/a;Ln1/l;II)V
+
+    invoke-virtual {v3, v4}, Ln1/k0;->r(Z)V
+
+    goto/16 :goto_1
+
+    :cond_3
+    instance-of v2, v1, Lco/fable/data/ActivityObject$ActivityUserPost;
+
+    if-eqz v2, :cond_6
+
+    const v2, -0x55a6937f
+
+    invoke-virtual {v3, v2}, Ln1/k0;->b0(I)V
+
+    move-object v14, v1
+
+    check-cast v14, Lco/fable/data/ActivityObject$ActivityUserPost;
+
+    invoke-virtual {v3, v0}, Ln1/k0;->g(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    invoke-virtual {v3}, Ln1/k0;->O()Ljava/lang/Object;
+
+    move-result-object v2
+
+    if-nez v1, :cond_4
+
+    if-ne v2, v5, :cond_5
+
+    :cond_4
+    new-instance v2, Lco/fable/feeds/home/e;
+
+    const/16 v1, 0x11
+
+    invoke-direct {v2, v1, v0}, Lco/fable/feeds/home/e;-><init>(ILqw/l;)V
+
+    invoke-virtual {v3, v2}, Ln1/k0;->m0(Ljava/lang/Object;)V
+
+    :cond_5
+    move-object/from16 v18, v2
+
+    check-cast v18, Lqw/a;
+
+    const/16 v20, 0x0
+
+    const/16 v21, 0x6
+
+    const/4 v15, 0x0
+
+    const-wide/16 v16, 0x0
+
+    move-object/from16 v19, p3
+
+    invoke-static/range {v14 .. v21}, Lmb/g;->PostBox-cf5BqRc(Lco/fable/data/ActivityObject$ActivityUserPost;ZJLqw/a;Ln1/l;II)V
+
+    invoke-virtual {v3, v4}, Ln1/k0;->r(Z)V
+
+    goto/16 :goto_1
+
+    :cond_6
+    instance-of v2, v1, Lco/fable/data/ActivityObject$ActivityBookList;
+
+    if-eqz v2, :cond_9
+
+    const v2, -0x55a3e59f
+
+    invoke-virtual {v3, v2}, Ln1/k0;->b0(I)V
+
+    move-object v14, v1
+
+    check-cast v14, Lco/fable/data/ActivityObject$ActivityBookList;
+
+    invoke-virtual {v3, v0}, Ln1/k0;->g(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    invoke-virtual {v3}, Ln1/k0;->O()Ljava/lang/Object;
+
+    move-result-object v2
+
+    if-nez v1, :cond_7
+
+    if-ne v2, v5, :cond_8
+
+    :cond_7
+    new-instance v2, Lco/fable/feeds/home/e;
+
+    const/16 v1, 0x12
+
+    invoke-direct {v2, v1, v0}, Lco/fable/feeds/home/e;-><init>(ILqw/l;)V
+
+    invoke-virtual {v3, v2}, Ln1/k0;->m0(Ljava/lang/Object;)V
+
+    :cond_8
+    move-object/from16 v18, v2
+
+    check-cast v18, Lqw/a;
+
+    const/16 v20, 0x0
+
+    const/16 v21, 0x6
+
+    const/4 v15, 0x0
+
+    const-wide/16 v16, 0x0
+
+    move-object/from16 v19, p3
+
+    invoke-static/range {v14 .. v21}, Lco/fable/feeds/home/s1;->ListBox-cf5BqRc(Lco/fable/data/ActivityObject$ActivityBookList;ZJLqw/a;Ln1/l;II)V
+
+    invoke-virtual {v3, v4}, Ln1/k0;->r(Z)V
+
+    goto :goto_1
+
+    :cond_9
+    instance-of v2, v1, Lco/fable/data/ActivityObject$ActivityReadingProgressLog;
+
+    if-eqz v2, :cond_c
+
+    const v2, -0x55a0d036
+
+    invoke-virtual {v3, v2}, Ln1/k0;->b0(I)V
+
+    move-object v15, v1
+
+    check-cast v15, Lco/fable/data/ActivityObject$ActivityReadingProgressLog;
+
+    invoke-virtual {v3, v0}, Ln1/k0;->g(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    invoke-virtual {v3}, Ln1/k0;->O()Ljava/lang/Object;
+
+    move-result-object v2
+
+    if-nez v1, :cond_a
+
+    if-ne v2, v5, :cond_b
+
+    :cond_a
+    new-instance v2, Lco/fable/feeds/home/e;
+
+    const/16 v1, 0x13
+
+    invoke-direct {v2, v1, v0}, Lco/fable/feeds/home/e;-><init>(ILqw/l;)V
+
+    invoke-virtual {v3, v2}, Ln1/k0;->m0(Ljava/lang/Object;)V
+
+    :cond_b
+    move-object/from16 v19, v2
+
+    check-cast v19, Lqw/a;
+
+    const/16 v21, 0x0
+
+    const/16 v22, 0xc
+
+    const/16 v16, 0x0
+
+    const-wide/16 v17, 0x0
+
+    move-object/from16 v14, p0
+
+    move-object/from16 v20, p3
+
+    invoke-static/range {v14 .. v22}, Lmb/n;->ReadingLogBox-uDo3WH8(Lco/fable/data/UserActivity;Lco/fable/data/ActivityObject$ActivityReadingProgressLog;ZJLqw/a;Ln1/l;II)V
+
+    invoke-virtual {v3, v4}, Ln1/k0;->r(Z)V
+
+    goto :goto_1
+
+    :cond_c
+    const v0, -0x559f0791
+
+    invoke-virtual {v3, v0}, Ln1/k0;->b0(I)V
+
+    invoke-virtual {v3, v4}, Ln1/k0;->r(Z)V
+
+    goto :goto_1
+
+    :cond_d
+    invoke-virtual {v3}, Ln1/k0;->U()V
+
+    :goto_1
+    sget-object v0, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    return-object v0
+.end method
+
+.method public static synthetic a(Lco/fable/data/UserActivity;Lqw/l;Lg0/o2;Ln1/l;I)Lkotlin/Unit;
+    .locals 0
+
+    invoke-static {p0, p1, p2, p3, p4}, Lco/fable/feeds/home/q1;->LikedNotification$lambda$0(Lco/fable/data/UserActivity;Lqw/l;Lg0/o2;Ln1/l;I)Lkotlin/Unit;
+
+    move-result-object p0
+
+    return-object p0
+.end method

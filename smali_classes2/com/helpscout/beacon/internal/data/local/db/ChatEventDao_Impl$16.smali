@@ -1,0 +1,179 @@
+.class Lcom/helpscout/beacon/internal/data/local/db/ChatEventDao_Impl$16;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/util/concurrent/Callable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/helpscout/beacon/internal/data/local/db/ChatEventDao_Impl;->updateAuthor(Ljava/lang/String;JLgw/c;)Ljava/lang/Object;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Ljava/util/concurrent/Callable<",
+        "Ljava/lang/Integer;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lcom/helpscout/beacon/internal/data/local/db/ChatEventDao_Impl;
+
+.field final synthetic val$authorId:J
+
+.field final synthetic val$eventId:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(Lcom/helpscout/beacon/internal/data/local/db/ChatEventDao_Impl;JLjava/lang/String;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lcom/helpscout/beacon/internal/data/local/db/ChatEventDao_Impl$16;->this$0:Lcom/helpscout/beacon/internal/data/local/db/ChatEventDao_Impl;
+
+    iput-wide p2, p0, Lcom/helpscout/beacon/internal/data/local/db/ChatEventDao_Impl$16;->val$authorId:J
+
+    iput-object p4, p0, Lcom/helpscout/beacon/internal/data/local/db/ChatEventDao_Impl$16;->val$eventId:Ljava/lang/String;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public call()Ljava/lang/Integer;
+    .locals 4
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/Exception;
+        }
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lcom/helpscout/beacon/internal/data/local/db/ChatEventDao_Impl$16;->this$0:Lcom/helpscout/beacon/internal/data/local/db/ChatEventDao_Impl;
+
+    invoke-static {v0}, Lcom/helpscout/beacon/internal/data/local/db/ChatEventDao_Impl;->g(Lcom/helpscout/beacon/internal/data/local/db/ChatEventDao_Impl;)Landroidx/room/e1;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroidx/room/e1;->acquire()Ld8/h;
+
+    move-result-object v0
+
+    iget-wide v1, p0, Lcom/helpscout/beacon/internal/data/local/db/ChatEventDao_Impl$16;->val$authorId:J
+
+    const/4 v3, 0x1
+
+    invoke-interface {v0, v3, v1, v2}, Ld8/f;->i(IJ)V
+
+    iget-object v1, p0, Lcom/helpscout/beacon/internal/data/local/db/ChatEventDao_Impl$16;->val$eventId:Ljava/lang/String;
+
+    const/4 v2, 0x2
+
+    if-nez v1, :cond_0
+
+    invoke-interface {v0, v2}, Ld8/f;->m(I)V
+
+    goto :goto_0
+
+    :cond_0
+    invoke-interface {v0, v2, v1}, Ld8/f;->f(ILjava/lang/String;)V
+
+    :goto_0
+    iget-object v1, p0, Lcom/helpscout/beacon/internal/data/local/db/ChatEventDao_Impl$16;->this$0:Lcom/helpscout/beacon/internal/data/local/db/ChatEventDao_Impl;
+
+    invoke-static {v1}, Lcom/helpscout/beacon/internal/data/local/db/ChatEventDao_Impl;->c(Lcom/helpscout/beacon/internal/data/local/db/ChatEventDao_Impl;)Landroidx/room/r0;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Landroidx/room/r0;->beginTransaction()V
+
+    :try_start_0
+    invoke-interface {v0}, Ld8/h;->v()I
+
+    move-result v1
+
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v1
+
+    iget-object v2, p0, Lcom/helpscout/beacon/internal/data/local/db/ChatEventDao_Impl$16;->this$0:Lcom/helpscout/beacon/internal/data/local/db/ChatEventDao_Impl;
+
+    invoke-static {v2}, Lcom/helpscout/beacon/internal/data/local/db/ChatEventDao_Impl;->c(Lcom/helpscout/beacon/internal/data/local/db/ChatEventDao_Impl;)Landroidx/room/r0;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Landroidx/room/r0;->setTransactionSuccessful()V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    iget-object v2, p0, Lcom/helpscout/beacon/internal/data/local/db/ChatEventDao_Impl$16;->this$0:Lcom/helpscout/beacon/internal/data/local/db/ChatEventDao_Impl;
+
+    invoke-static {v2}, Lcom/helpscout/beacon/internal/data/local/db/ChatEventDao_Impl;->c(Lcom/helpscout/beacon/internal/data/local/db/ChatEventDao_Impl;)Landroidx/room/r0;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Landroidx/room/r0;->endTransaction()V
+
+    iget-object v2, p0, Lcom/helpscout/beacon/internal/data/local/db/ChatEventDao_Impl$16;->this$0:Lcom/helpscout/beacon/internal/data/local/db/ChatEventDao_Impl;
+
+    invoke-static {v2}, Lcom/helpscout/beacon/internal/data/local/db/ChatEventDao_Impl;->g(Lcom/helpscout/beacon/internal/data/local/db/ChatEventDao_Impl;)Landroidx/room/e1;
+
+    move-result-object v2
+
+    invoke-virtual {v2, v0}, Landroidx/room/e1;->release(Ld8/h;)V
+
+    return-object v1
+
+    :catchall_0
+    move-exception v1
+
+    iget-object v2, p0, Lcom/helpscout/beacon/internal/data/local/db/ChatEventDao_Impl$16;->this$0:Lcom/helpscout/beacon/internal/data/local/db/ChatEventDao_Impl;
+
+    invoke-static {v2}, Lcom/helpscout/beacon/internal/data/local/db/ChatEventDao_Impl;->c(Lcom/helpscout/beacon/internal/data/local/db/ChatEventDao_Impl;)Landroidx/room/r0;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Landroidx/room/r0;->endTransaction()V
+
+    iget-object v2, p0, Lcom/helpscout/beacon/internal/data/local/db/ChatEventDao_Impl$16;->this$0:Lcom/helpscout/beacon/internal/data/local/db/ChatEventDao_Impl;
+
+    invoke-static {v2}, Lcom/helpscout/beacon/internal/data/local/db/ChatEventDao_Impl;->g(Lcom/helpscout/beacon/internal/data/local/db/ChatEventDao_Impl;)Landroidx/room/e1;
+
+    move-result-object v2
+
+    invoke-virtual {v2, v0}, Landroidx/room/e1;->release(Ld8/h;)V
+
+    throw v1
+.end method
+
+.method public bridge synthetic call()Ljava/lang/Object;
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/Exception;
+        }
+    .end annotation
+
+    .line 2
+    invoke-virtual {p0}, Lcom/helpscout/beacon/internal/data/local/db/ChatEventDao_Impl$16;->call()Ljava/lang/Integer;
+
+    move-result-object v0
+
+    return-object v0
+.end method
